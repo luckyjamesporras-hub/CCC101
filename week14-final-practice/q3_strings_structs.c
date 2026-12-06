@@ -39,10 +39,10 @@ int main() {
             found = 1;
             break;
         }
+    }    
     
     if (found == 0) {
         printf("%s not found\n", searchName);
     }
     return 0;
-    }
 }
