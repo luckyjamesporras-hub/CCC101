@@ -46,7 +46,7 @@ int LowIndex(int score[]){
         if(score[i] < Low){
             Low = score[i]; // Update lowest value
         }
-        if(score[i] == Low){
+        if(score[i] = Low){
             index = i; // Save the index
         }
     }
@@ -63,7 +63,7 @@ void main(){
     
     // Count how many scores are greater than or equal to the average
     int passed = 0;
-    for(int i = 1; i < SIZE; i++){
+    for(int i = 1; i <= SIZE; i++){
         if(score[i] >= average){
             passed++;
         }
